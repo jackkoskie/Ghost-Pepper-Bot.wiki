@@ -1,0 +1,1 @@
+© Ghost Pepper Development, 2020
